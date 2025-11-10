@@ -1,0 +1,13 @@
+[package]
+name = "visnav_calibration_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+
+sophus = "0.15.0"
+sophus_lie = "0.15.0"
+sophus_opt = "0.15.0"
+sophus_autodiff = "0.15.0"

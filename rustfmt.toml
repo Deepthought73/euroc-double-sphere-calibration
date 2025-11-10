@@ -1,0 +1,10 @@
+edition = "2024"
+
+reorder_imports = true
+imports_indent = "Block"
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+
+reorder_impl_items = true
+
+use_small_heuristics = "Max"

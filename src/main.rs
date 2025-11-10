@@ -6,10 +6,10 @@ mod double_sphere_reprojection;
 
 use std::{fs, time::Instant};
 
-use sophus_autodiff::{linalg::VecF64, params::HasParams};
+use sophus_autodiff::linalg::VecF64;
 use sophus_lie::{IsAffineGroup, Isometry3F64};
 use sophus_opt::{
-    nlls::{CostFn, CostTerms, LinearSolverType, OptParams, optimize_nlls},
+    nlls::{CostFn, CostTerms, OptParams, optimize_nlls},
     variables::{VarBuilder, VarFamily, VarKind},
 };
 
